@@ -1,0 +1,6 @@
+{
+  "name": "FOS13 Umfrage 2026",
+  "description": "Die große Klassenauswertung der FOS13 mit interaktiven Statistiken, Rankings, Duos und Fach-Spezialberichten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
